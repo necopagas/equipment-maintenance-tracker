@@ -22,5 +22,12 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
 }
+
+/* Subtle typography improvements */
+h1,h2,h3,h4,h5,h6 { letter-spacing: -0.01em; }
+.prose p { line-height: 1.6; }
+
+/* Note: Prefer inline utility classes for tables to avoid CSS tooling warnings. */
+
